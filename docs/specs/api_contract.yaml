@@ -1,0 +1,4 @@
+# API_CONTRACT.md
+
+> **Nota:** Este proyecto es 100% frontend, sin backend ni endpoints HTTP. Toda la lógica y persistencia se realiza en el navegador, usando almacenamiento local (`localStorage`).  
+> **Sin endpoints HTTP.**

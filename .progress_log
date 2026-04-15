@@ -1,0 +1,103 @@
+{
+  "project_id": "52803ae8-5dc5-4264-b470-19062c171692",
+  "project_name": "Calculadora Basica",
+  "goal": "Implementar el proyecto: Calculadora Basica\n\nVisión: El proyecto \"Calculadora Básica Web\" tiene como objetivo principal proporcionar una herramienta digital accesible y extremadamente sencilla para realizar operaciones fundamentales de suma y resta a través de un navegador web. Actualmente, los usua",
+  "last_updated": "2026-04-15T17:50:54.898436Z",
+  "total_items": 6,
+  "completed_count": 6,
+  "status": "completed",
+  "current_item_index": 6,
+  "spec_file": "SPEC.md",
+  "plan_file": "DEVELOPMENT_PLAN.md",
+  "contract_manifest_available": true,
+  "all_files_created": [
+    "src/models/OperationRecord.js",
+    "src/models/OperationInput.js",
+    "src/models/ValidationResult.js",
+    "src/utils/validation.js",
+    "src/utils/operations.js",
+    "src/utils/storage.js",
+    "src/state/useCalculator.js",
+    "src/components/Calculator.js",
+    "src/components/History.js",
+    "src/components/ErrorDisplay.js",
+    "src/index.html",
+    "src/styles.css",
+    "src/main.js",
+    "README.md",
+    "docker-compose.yml",
+    "run.sh",
+    ".env.example",
+    ".gitignore",
+    "Dockerfile"
+  ],
+  "items": [
+    {
+      "item_number": 1,
+      "title": "Foundation — Data Models, Utility Functions, and Contracts",
+      "wave": 1,
+      "files_created": [
+        "src/models/OperationRecord.js",
+        "src/models/OperationInput.js",
+        "src/models/ValidationResult.js",
+        "src/utils/validation.js",
+        "src/utils/operations.js",
+        "src/utils/storage.js"
+      ],
+      "completed_at": "2026-04-15T17:48:40.608163Z"
+    },
+    {
+      "item_number": 2,
+      "title": "State Management Hook",
+      "wave": 2,
+      "files_created": [
+        "src/state/useCalculator.js"
+      ],
+      "completed_at": "2026-04-15T17:48:56.240564Z"
+    },
+    {
+      "item_number": 3,
+      "title": "UI Components",
+      "wave": 3,
+      "files_created": [
+        "src/components/Calculator.js",
+        "src/components/History.js",
+        "src/components/ErrorDisplay.js"
+      ],
+      "completed_at": "2026-04-15T17:50:10.227404Z"
+    },
+    {
+      "item_number": 4,
+      "title": "Application Entry Point and Styling",
+      "wave": 4,
+      "files_created": [
+        "src/index.html",
+        "src/styles.css",
+        "src/main.js"
+      ],
+      "completed_at": "2026-04-15T17:50:36.147029Z"
+    },
+    {
+      "item_number": 5,
+      "title": "Infrastructure & Deployment",
+      "wave": 1,
+      "files_created": [
+        "README.md",
+        "docker-compose.yml",
+        "run.sh",
+        ".env.example",
+        ".gitignore"
+      ],
+      "completed_at": "2026-04-15T17:50:50.109111Z"
+    },
+    {
+      "item_number": 6,
+      "title": "Recovery Attempt 1/2: Fix Missing/Defective Files",
+      "wave": 1,
+      "files_created": [
+        "Dockerfile"
+      ],
+      "completed_at": "2026-04-15T17:50:54.898436Z"
+    }
+  ]
+}
